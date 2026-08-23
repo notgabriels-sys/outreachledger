@@ -156,6 +156,8 @@ nor represents a real person, label, venue, studio, or institution.
 
 ---
 
+---
+
 <!-- funnel-footer -->
 Part of the Gabriel Tools + Code catalog — [browse all tools, products, repositories, and services](https://gabriel-tools-and-code.notgabriels960914.chatgpt.site/).
 
